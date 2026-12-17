@@ -80,8 +80,8 @@ tools:
       required:
         - date
         - meal_id
-    # risk: ordering is external by the plan's rule; it also costs money, for Jan to review
-    risk: external
+    # risk: ordering costs money, so the Selu always asks first (Jan, 17 Dec 2026)
+    risk: destructive
     recommended_policy: ask
 
   - name: cancel_order
