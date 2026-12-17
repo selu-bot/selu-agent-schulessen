@@ -22,6 +22,7 @@ tools:
           type: boolean
           description: "Include meals that are listed but not currently active. Default false."
       required: []
+    risk: read
     recommended_policy: allow
 
   - name: get_cart
@@ -41,6 +42,7 @@ tools:
           type: string
           description: "End date in YYYY-MM-DD format. Defaults to Friday, or the start day on weekends. Maximum range 93 days."
       required: []
+    risk: read
     recommended_policy: allow
 
   - name: place_order
@@ -78,6 +80,8 @@ tools:
       required:
         - date
         - meal_id
+    # risk: ordering is external by the plan's rule; it also costs money, for Jan to review
+    risk: external
     recommended_policy: ask
 
   - name: cancel_order
@@ -102,6 +106,7 @@ tools:
       required:
         - date
         - meal_id
+    risk: destructive
     recommended_policy: ask
 
 network:
