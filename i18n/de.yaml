@@ -18,6 +18,13 @@ capabilities:
       cancel_order:
         display_name: Essen abbestellen
         description: Bestelle ein bestaetigtes Essen nach Pruefung der Stornoerlaubnis ab.
+    credentials:
+      USERNAME:
+        label: "Benutzername oder Kartennummer"
+        description: "Der Benutzername oder die Kartennummer, mit der du dich auf schulessen.net anmeldest."
+      PASSWORD:
+        label: "Passwort"
+        description: "Das Passwort, mit dem du dich auf schulessen.net anmeldest."
 
 approval:
   tools:

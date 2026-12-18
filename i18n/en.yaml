@@ -18,6 +18,13 @@ capabilities:
       cancel_order:
         display_name: Cancel order
         description: Cancel a confirmed lunch order after checking cancellation permission.
+    credentials:
+      USERNAME:
+        label: "Username or card number"
+        description: "The username or card number you sign in to schulessen.net with."
+      PASSWORD:
+        label: "Password"
+        description: "The password you sign in to schulessen.net with."
 
 approval:
   tools:

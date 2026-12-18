@@ -119,12 +119,15 @@ filesystem: temp
 credentials:
   - name: USERNAME
     scope: user
+    credential_type: text
     required: true
-    description: "schulessen.net username or card number"
+    label: "Username or card number"
+    description: "The username or card number you sign in to schulessen.net with."
   - name: PASSWORD
     scope: user
     required: true
-    description: "schulessen.net password"
+    label: "Password"
+    description: "The password you sign in to schulessen.net with."
 
 resources:
   max_memory_mb: 128
